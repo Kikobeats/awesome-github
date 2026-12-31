@@ -23,6 +23,7 @@
 + [GitHub Template Guidelines](https://github.com/cezaraugusto/github-template-guidelines) – Guidelines for creating template files for a GitHub project.
 + [Hub](https://hub.GitHub.com) – Makes git better with GitHub.
 
++ [BloodSugar](https://github.com/z99wE/BloodSugar) - Release tooling for Blood programs as a GitHub Action and reusable workflow: one git tag ships cross-platform builds to npm, Homebrew, Scoop and checksum-verified installers.
 ## Websites
 
 + [git.io](https://git.io/) – URL shortener for GitHub.
